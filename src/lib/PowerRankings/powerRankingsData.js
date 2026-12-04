@@ -345,5 +345,232 @@ export const POWER_RANKINGS = {
 	    }
 	  ]
 	},
-
+	10: {
+  rankings: [
+    {
+      rank: 1,
+      previousRank: 1,
+      team: 'connorbrannick',
+      commentary: 'CONNOR IS STARTING TO LOOK LIKE THE TEAM TO BEAT. 184.76 points and another win, this time against Dykes. Jahmyr Gibbs absolutely exploded for 45.2, Brock Purdy added 32.16, and Isaiah Likely chipped in 24.2. That is a ridiculous amount of production from three starters. Connor stays at number one, and the AFC South lead is looking increasingly comfortable. The rest of the league is going to need a pretty special performance to knock this team off.'
+    },
+    {
+      rank: 2,
+      previousRank: 5,
+      team: 'Slim Pickens',
+      commentary: 'SLIM JUST HANDED THOY A REALITY CHECK. A 155.36-point performance and a convincing win over one of the league’s top teams. Jayden Daniels led the way with 23.76, Myles Price scored 21.6, and Chimere Dike added 19.2. This was a complete team effort, and the win is arguably more important than the score itself. Slim moves into the top two and is looking like a legitimate NFC North contender. Keep this up and the division race could get very interesting.'
+    },
+    {
+      rank: 3,
+      previousRank: 2,
+      team: 'thoy113',
+      commentary: 'A tough loss to Slim, but 116.32 points is not a reason to panic. James Cook led the way with 23.7, Jared Goff added 22.92, and the lineup just never found enough additional production. Thoy slides one spot, but the roster still has the talent to compete with anybody. The NFC East is going to be a battle, and this team cannot afford to let one disappointing week turn into a trend.'
+    },
+    {
+      rank: 4,
+      previousRank: 4,
+      team: 'The Dykes of Hazard',
+      commentary: 'RUNNING INTO CONNOR THIS WEEK WAS NOT IDEAL. Dykes scored 127.94, which is a perfectly respectable total, but it was never going to be enough against 184.76. Tony Pollard, C.J. Stroud, and Seth McGowan all cleared 21 points, so there were some positives. The AFC West remains a real opportunity, but the Fighting Lil Jonahs are still in the picture. Dykes needs to keep collecting wins instead of letting the division get away.'
+    },
+    {
+      rank: 5,
+      previousRank: 3,
+      team: 'Ja’Marr Chase Little Kids',
+      commentary: 'JA’MARR PUT UP 121.68, BUT BAUMY HAD JUST ENOUGH TO GET THE WIN. Ja’Marr Chase himself delivered 33.1, Trevor Lawrence added 29.28, and Jonathan Taylor contributed 13.8. The top-end production is there, but the rest of the lineup needs to do more. Dropping a couple of spots after a loss is fair, but this team is nowhere near out of the NFC East race.'
+    },
+    {
+      rank: 6,
+      previousRank: 6,
+      team: 'Baumy1220',
+      commentary: 'BAUMY GETS A MUCH-NEEDED WIN OVER JA’MARR. Chuba Hubbard led the way with 35.7, Stefon Diggs added 17.8, and Derrick Henry contributed 16.5. The 128.40-point total was not the biggest of the week, but beating a division rival matters. Slim is setting the pace in the NFC North, and Baumy needs to keep putting wins together if he wants to make a run at the division or stay in the wild-card conversation.'
+    },
+    {
+      rank: 7,
+      previousRank: 9,
+      team: 'The Fighting Lil Jonahs',
+      commentary: 'THE FIGHTING LIL JONAHS TAKE CARE OF BUSINESS AGAINST MAYE. Parker Washington scored 28.2, Chase Brown added 26.8, and Blake Corum chipped in 22.9. That is a strong trio of performances, and the 132.60-point win keeps this team moving in the right direction. The AFC West is there for the taking, and this roster is starting to look like it can make a serious playoff push.'
+    },
+    {
+      rank: 8,
+      previousRank: 10,
+      team: 'Curious George',
+      commentary: '172.82 POINTS. WHERE HAS THIS BEEN? Curious George absolutely demolished Woman Respector, led by Joe Burrow’s 33.16, Amon-Ra St. Brown’s 23.8, and Nico Collins’ 22.9. That is the kind of lineup performance that reminds everyone this roster has real upside. The record still makes the playoff path difficult, but this was easily one of the best performances of the season. At least Ryne has given the league something to worry about.'
+    },
+    {
+      rank: 9,
+      previousRank: 7,
+      team: 'The Toledo Whiteskins',
+      commentary: 'A WIN IS A WIN, BUT THIS ONE WAS CLOSER THAN IT NEEDED TO BE. Toledo beat Tax with 127.56 points, led by Christian McCaffrey’s massive 46.3-point performance. Matthew Stafford added 20.76, but the supporting cast did not do much. McCaffrey is carrying a serious workload, and Toledo needs more consistent contributions around him. Still, the NFC East race is wide open, and a win over a division rival is valuable.'
+    },
+    {
+      rank: 10,
+      previousRank: 8,
+      team: 'Tax Evasion',
+      commentary: 'A ROUGH WEEK FOR TAX EVASION. Just 100.08 points and a loss to Toledo. Emmett Johnson was the clear bright spot with 35.6, while Kirk Cousins added 16.38. There simply was not enough production elsewhere to compete. Tax drops a couple of spots, but this is not a reason to abandon the season. The NFC North is competitive, and there is still time to make a push. The lineup just needs to give Emmett a little help.'
+    },
+    {
+      rank: 11,
+      previousRank: 11,
+      team: '(Maye) B Win 3?',
+      commentary: 'MAYE HAD SOME BIG INDIVIDUAL PERFORMANCES, BUT THE RESULT WAS STILL A LOSS. Jaxon Smith-Njigba scored 29.6, Deebo Samuel added 29, and Bhayshul Tuten contributed 20.8. That is over 79 points from three players, which makes the rest of the lineup’s performance even more frustrating. The AFC South is dominated by Connor, so the road to the postseason is looking difficult. Still, this team has enough talent to play spoiler.'
+    },
+    {
+      rank: 12,
+      previousRank: 12,
+      team: '#1 Woman Respector',
+      commentary: '145.24 POINTS AND STILL A LOSS. George Pickens went absolutely nuclear with 40 points, Josh Allen added 24.34, and DJ Moore scored 17.9. Unfortunately, Curious George put up 172.82, so even a strong performance was not enough. The record remains the biggest issue, and the AFC West is a long way from being settled. There is still time to make noise, but the wins need to start coming.'
+    }
+  ]
+},
+11: {
+  rankings: [
+    {
+      rank: 1,
+      previousRank: 1,
+      team: 'connorbrannick',
+      commentary: 'ANOTHER WEEK, ANOTHER CONNOR WIN. 169.50 points against Woman Respector, with Dak Prescott leading the way at 36.9, Jonah Coleman adding 35.4, and Jahmyr Gibbs contributing 28.8. This roster continues to produce at an elite level, and the AFC South lead is looking more secure every week. Connor is not just winning; he is consistently putting up the kind of scores that make everyone else nervous.'
+    },
+    {
+      rank: 2,
+      previousRank: 2,
+      team: 'Slim Pickens',
+      commentary: 'SLIM KEEPS THE MOMENTUM GOING. A 143.96-point win over Ja’Marr, led by CeeDee Lamb’s 28.7 and Chimere Dike’s 24.5. Jayden Daniels added another 18.06, and the lineup continues to get contributions from multiple positions. Slim is making a serious push for the NFC North title. Baumy is still close enough to make things interesting, but Slim is doing exactly what a division leader should be doing.'
+    },
+    {
+      rank: 3,
+      previousRank: 3,
+      team: 'thoy113',
+      commentary: 'A HEARTBREAKER FOR THOY. 139.86 points would have beaten plenty of teams this week, but Tax Evasion came through with 144.2. Patrick Mahomes scored 24.96, Mike Evans added 22.4, and Bucky Irving contributed 21. The offense did its job, but the defense of the matchup was just a little better. Thoy stays in the top three, though the NFC East race is getting tighter. There is no room for another close loss.'
+    },
+    {
+      rank: 4,
+      previousRank: 4,
+      team: 'The Dykes of Hazard',
+      commentary: 'DYKES GETS THE WIN AND KEEPS THE AFC WEST RACE ALIVE. A 130.46-point performance against Maye, led by C.J. Stroud’s 21.96 and Chris Olave’s 18.2. Chicago’s defense also chipped in 17. The score was not spectacular, but this was a solid team win. The Fighting Lil Jonahs are still the team to catch, but Dykes is staying close enough to make the division interesting.'
+    },
+    {
+      rank: 5,
+      previousRank: 7,
+      team: 'The Fighting Lil Jonahs',
+      commentary: 'THE DEFENDING CHAMPS ARE STARTING TO LOOK LIKE A PLAYOFF TEAM AGAIN. A 132.90-point win over Curious George, with Ladd McConkey, Antonio Williams, and Parker Washington all contributing. Nobody had a monster week, but the lineup was balanced enough to get the job done. The AFC West lead is still within reach, and this team is putting together the kind of consistent results that matter more than one huge scoring week.'
+    },
+    {
+      rank: 6,
+      previousRank: 6,
+      team: 'Baumy1220',
+      commentary: 'BAUMY GETS A WIN AND A LITTLE BREATHING ROOM. The 119.14-point performance was not pretty, but it was enough to beat Toledo. Chuba Hubbard led the team with 29, Derrick Henry added 19.6, and Caleb Williams contributed 15.84. Slim remains the team to beat in the NFC North, but Baumy is still right there. The division race and the wild-card picture are both worth watching.'
+    },
+    {
+      rank: 7,
+      previousRank: 5,
+      team: 'Ja’Marr Chase Little Kids',
+      commentary: 'A TOUGH LOSS TO SLIM, AND THE OFFENSE NEVER REALLY GOT GOING. Ja’Marr finished with 102.34, led by George Kittle’s 16.9, Houston’s defense at 16, and Trevor Lawrence at 14.74. That is not enough production from a roster with this much name recognition. The NFC East is still competitive, but Toledo and Thoy are not going to wait around. Ja’Marr needs a bounce-back week.'
+    },
+    {
+      rank: 8,
+      previousRank: 10,
+      team: 'Tax Evasion',
+      commentary: 'TAX EVASION JUST PULLED OFF ONE OF THE BIGGEST WINS OF THE WEEK. 144.20 points and a win over Thoy, who scored 139.86. Emmett Johnson led the way with 26.3, Ashton Jeanty added 25.9, and KaVontae Turpin scored 24. That is a much-needed win against a strong opponent. Tax is still chasing in the NFC North, but this is exactly the kind of result that can change the direction of a season. The tax man came to collect.'
+    },
+    {
+      rank: 9,
+      previousRank: 9,
+      team: 'The Toledo Whiteskins',
+      commentary: 'A DISAPPOINTING LOSS TO BAUMY, AND A VERY QUIET 83.22 POINTS. Cam Ward was the top scorer with 22.22, Drew Stevens added 18, and Christian McCaffrey managed 14.2. That is not nearly enough from the roster’s biggest pieces. Toledo still has a strong position in the NFC East race, but this was a missed opportunity to create some separation. One bad week is manageable; a second one could make things uncomfortable.'
+    },
+    {
+      rank: 10,
+      previousRank: 8,
+      team: 'Curious George',
+      commentary: 'THE WEEK 10 EXPLOSION DID NOT TURN INTO A STREAK. Curious scored 108.74 in a loss to the Fighting Lil Jonahs. Justin Herbert led the team with 23.44, Nico Collins added 14.3, and Cam Little scored 13. The lineup just did not have the firepower to keep pace. The playoff picture is getting tougher, and Curious needs more than occasional monster performances to climb back into contention.'
+    },
+    {
+      rank: 11,
+      previousRank: 11,
+      team: '#1 Woman Respector',
+      commentary: 'A LOSS TO CONNOR IS NOT EXACTLY A SHOCK, BUT 114.86 WAS NOT ENOUGH TO MAKE IT INTERESTING. George Pickens scored 22.3, DJ Moore added 21.6, and Breece Hall contributed 20.5. There were some positives, but the matchup against Connor was always going to require a bigger performance. The AFC West is still led by the Fighting Lil Jonahs, with Dykes chasing. Woman Respector needs a strong finish to have any chance of getting involved.'
+    },
+    {
+      rank: 12,
+      previousRank: 12,
+      team: '(Maye) B Win 3?',
+      commentary: 'ANOTHER LOSS FOR MAYE, THIS TIME TO DYKES. Joe Burrow scored 19.9, Tyler Bass added 17, and Saquon Barkley contributed 14.5. The team could not get enough production across the lineup to compete. The AFC South is Connor’s division, and the playoff path is getting increasingly difficult. There is still pride to play for, and a spoiler role is available, but this roster needs a much better finish.'
+    }
+  ]
+},
+12: {
+  rankings: [
+    {
+      rank: 1,
+      previousRank: 1,
+      team: 'connorbrannick',
+      commentary: '194.64. THAT IS JUST ABSURD. Connor completely dismantled Curious George, with Jahmyr Gibbs scoring 49.2, Javonte Williams adding 33.3, and Dak Prescott contributing 26.54. This roster is firing on all cylinders, and the AFC South is firmly in Connor’s hands. At 10-2, Connor is sitting in the driver’s seat for a first-round bye. The rest of the league is going to need a miracle to catch this team.'
+    },
+    {
+      rank: 2,
+      previousRank: 6,
+      team: 'Baumy1220',
+      commentary: 'BAUMY JUST DROPPED 185.30 AND MADE A STATEMENT. Chuba Hubbard exploded for 46, Caleb Williams added 25.8, and Rome Odunze scored 25.2. That is a massive performance, and the win over Woman Respector was never in doubt. Baumy is now 7-5 and very much alive in the NFC North race. Slim still has the division lead, but Baumy is also in the wild-card conversation. This is exactly the time of year to start heating up.'
+    },
+    {
+      rank: 3,
+      previousRank: 2,
+      team: 'Slim Pickens',
+      commentary: 'SLIM BEATS TAX AND KEEPS CONTROL OF THE NFC NORTH. Rhamondre Stevenson went off for 42 points, Chimere Dike added 20, and CeeDee Lamb contributed 19.9. The 159.70-point performance was excellent, and beating a division rival is even more valuable. Slim remains 8-4 and holds the division lead. Baumy is still chasing, but Slim has earned the right to control its own destiny.'
+    },
+    {
+      rank: 4,
+      previousRank: 3,
+      team: 'thoy113',
+      commentary: 'THOY GETS A WIN OVER MAYE AND STAYS IN THE NFC EAST RACE. Bucky Irving led the way with 31.7, James Cook added 23.5, and T.J. Hockenson chipped in 17.3. The 134.96-point total was enough to take care of business. At 7-5, Thoy is tied with Baumy and Ja’Marr in the wild-card conversation, but currently has the strongest points-for total of that group. Toledo is still the division leader, so Thoy has plenty to play for over the final stretch.'
+    },
+    {
+      rank: 5,
+      previousRank: 5,
+      team: 'The Fighting Lil Jonahs',
+      commentary: 'THE FIGHTING LIL JONAHS TAKE DOWN DYKES IN A HUGE AFC WEST MATCHUP. DeVonta Smith scored 39.5, Blake Corum added 31.5, and Bijan Robinson contributed 29.3. That is a ridiculous trio of performances and a massive 148.26-point win. At 7-5, the Jonahs currently lead the AFC West and control their playoff path. Dykes is still close, but this was a very important division win.'
+    },
+    {
+      rank: 6,
+      previousRank: 4,
+      team: 'The Dykes of Hazard',
+      commentary: 'DYKES PUT UP 139.24, BUT RAN INTO A TEAM THAT WAS ON FIRE. D’Andre Swift scored 28.7, C.J. Stroud added 25.54, and Chris Olave contributed 19.9. Unfortunately, it was not enough to beat the Fighting Lil Jonahs. At 6-6, Dykes is still in the AFC West race, but the loss makes the division title more difficult. The good news is that Dykes currently occupies the AFC wild-card spot under the one-wild-card-per-conference format. There is still a lot to play for.'
+    },
+    {
+      rank: 7,
+      previousRank: 9,
+      team: 'The Toledo Whiteskins',
+      commentary: 'TOLEDO BOUNCES BACK WITH A 153.42-POINT WIN OVER JA’MARR. Jalen Coker led the way with 27.2, Cam Ward added 26.42, and Omarion Hampton scored 21.4. That is a much more complete performance than last week, and the win keeps Toledo in the driver’s seat in the NFC East. At 8-4, this team currently holds a division title and a playoff spot. The job is not finished, but this was a very important response.'
+    },
+    {
+      rank: 8,
+      previousRank: 8,
+      team: 'Tax Evasion',
+      commentary: 'TAX PUT UP 142.94, BUT SLIM WAS JUST A LITTLE BETTER. The Steelers defense led the way with 28, KaVontae Turpin added 23, and Emmett Johnson scored 19.6. It was a solid performance, but losing to a division rival makes the result sting more. Tax is now 5-7 and needs a strong finish to get back into the NFC North conversation. The wild-card route is also getting difficult with several teams sitting at 7-5.'
+    },
+    {
+      rank: 9,
+      previousRank: 7,
+      team: 'Ja’Marr Chase Little Kids',
+      commentary: 'A DISAPPOINTING LOSS TO TOLEDO, AND THE NFC EAST RACE IS GETTING TIGHTER. Jonathan Taylor scored 33.9, Tyler Allgeier added 19.6, and Trevor Lawrence contributed 16.42. The 119.62-point total was not terrible, but Toledo put up 153.42. Ja’Marr is still 7-5 and very much in the wild-card mix, but Thoy currently has the points-for advantage. The final stretch is going to matter a lot.'
+    },
+    {
+      rank: 10,
+      previousRank: 11,
+      team: '(Maye) B Win 3?',
+      commentary: 'MAYE PUT UP 123.94, BUT THOY HAD ENOUGH TO GET THE WIN. Jaxon Smith-Njigba scored 24.8, Chris Rodriguez Jr. added 21.8, and Joe Burrow contributed 20.14. A more competitive performance, but the record remains the biggest obstacle. With Connor controlling the AFC South, the division route is essentially blocked. Maye needs to finish strong and try to play spoiler for the teams fighting for playoff position.'
+    },
+    {
+      rank: 11,
+      previousRank: 10,
+      team: 'Curious George',
+      commentary: 'WEEK 10 FEELS LIKE A LONG TIME AGO. Curious scored just 90.50 against Connor, with Amon-Ra St. Brown leading the way at 21.6, Nico Collins adding 15.2, and Cam Little scoring 15. The matchup was always going to be difficult, but this was a rough result after such a promising performance two weeks ago. At 3-9, the playoff picture is effectively out of reach. There is still time to play spoiler, though, and nobody wants to be the team that gives Curious a reason to celebrate.'
+    },
+    {
+      rank: 12,
+      previousRank: 11,
+      team: '#1 Woman Respector',
+      commentary: '77.64 POINTS. NOT MUCH ELSE TO SAY. Ka’imi Fairbairn led the team with 17, Jameson Williams added 12.5, and George Pickens managed just 10.7. Baumy put up 185.30, so this one was over early. At 2-10, the playoff picture is out of reach, and the focus has to be on finishing the season with a little dignity. The name still says number one, but the scoreboard has been telling a very different story.'
+    }
+  ]
+},
 };
