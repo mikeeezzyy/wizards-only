@@ -573,4 +573,81 @@ export const POWER_RANKINGS = {
     }
   ]
 },
+
+13: {
+  rankings: [
+    {
+      rank: 1,
+      previousRank: 1,
+      team: 'connorbrannick',
+      commentary: "Connor finally takes a loss, and it could not have been much closer. Toledo beats him by just 0.48 points, 133.60–133.12. Brock Purdy scored 29.82, Matthew Golden added 24.1, and Jahmyr Gibbs had 23.5, but it still wasn't enough. One close loss doesn't change the bigger picture. Connor is still 10-3 and firmly in control of the AFC South. The division title and a potential first-round bye remain the main objectives."
+    },
+    {
+      rank: 2,
+      previousRank: 2,
+      team: 'Baumy1220',
+      commentary: "BAUMY IS HEATING UP AT THE PERFECT TIME. A 143.66–101.48 win over Tax, led by Carnell Tate's 29.7, Rome Odunze's 27.9, and Caleb Williams' 21.16. Baumy is now 8-5 and right in the NFC North race with Slim. The division title is still available, and even if that doesn't happen, Baumy is firmly in the NFC wild-card conversation. This roster is starting to look dangerous."
+    },
+    {
+      rank: 3,
+      previousRank: 4,
+      team: 'thoy113',
+      commentary: "THOY GETS A BIG DIVISION WIN OVER JA'MARR. A 132.22–120.36 victory, with Zach Charbonnet leading the way at 28 and Bucky Irving adding 21.3. Thoy is now 8-5 and tied with Baumy and the Fighting Lil Jonahs in the overall record column. The NFC East is still Toledo's to lose, but Thoy is very much alive in the division race. If the division slips away, the wild card is currently looking promising."
+    },
+    {
+      rank: 4,
+      previousRank: 3,
+      team: 'Slim Pickens',
+      commentary: "A TOUGH LOSS FOR SLIM, WHO GETS TAKEN DOWN BY THE FIGHTING LIL JONAHS, 118.52–98.20. CeeDee Lamb led the way with 19.9, but there just wasn't enough production elsewhere. Slim drops a spot, but remains 8-5 and still has a strong position in the NFC North. Baumy is right on the doorstep, though, so this division race is officially getting serious. No more weeks to sleepwalk through."
+    },
+    {
+      rank: 5,
+      previousRank: 5,
+      team: 'The Fighting Lil Jonahs',
+      commentary: "THE FIGHTING LIL JONAHS TAKE DOWN THE NFC NORTH LEADER. A 118.52–98.20 win over Slim, with Bo Nix scoring 22.92, Ladd McConkey adding 17.2, and DeVonta Smith contributing 15.5. It wasn't a massive scoring week, but the win is what matters. At 8-5, the Jonahs are still in the AFC West driver's seat, and the division title would guarantee a playoff spot. The defending champs are starting to look like a legitimate threat again."
+    },
+    {
+      rank: 6,
+      previousRank: 7,
+      team: 'The Toledo Whiteskins',
+      commentary: "TOLEDO JUST STOLE ONE FROM CONNOR BY 0.48 POINTS. That's a massive win, especially against the league's top team. Cam Ward scored 26.1, Christian McCaffrey added 24.8, and Christian Watson contributed 19.3. Toledo moves to 9-4 and continues to lead the NFC East. This team is in excellent position to secure a division title and an automatic playoff spot. The question now is whether Toledo can carry this momentum into the postseason."
+    },
+    {
+      rank: 7,
+      previousRank: 6,
+      team: 'The Dykes of Hazard',
+      commentary: "DYKES TAKES CARE OF BUSINESS AGAINST WOMAN RESPECTOR, WINNING 103.52–91.68. Drake London scored 21.3, Kenneth Walker added 20, and Dohnte Meyers chipped in 14.8. Not a spectacular performance, but a win is a win. Dykes is now 7-6 and still within striking distance of the Fighting Lil Jonahs in the AFC West. Under the one-wild-card-per-conference format, Dykes is also right in the AFC wild-card conversation. These final weeks are going to matter."
+    },
+    {
+      rank: 8,
+      previousRank: 9,
+      team: "Ja'Marr Chase Little Kids",
+      commentary: "JA'MARR LOSES A BIG ONE TO THOY, 132.22–120.36. Ja'Marr Chase did his part with 27.2, Tyler Allgeier added 26.3, and Trevor Lawrence contributed 14.56. Unfortunately, the rest of the lineup couldn't keep pace. At 7-6, Ja'Marr is still alive in the NFC East race, but Toledo and Thoy are ahead. The NFC wild-card race is also crowded, so there is very little room for another loss."
+    },
+    {
+      rank: 9,
+      previousRank: 8,
+      team: 'Tax Evasion',
+      commentary: "A BRUTAL LOSS FOR TAX EVASION. Just 101.48 points against Baumy's 143.66. Kirk Cousins led the team with 24.18, but there wasn't enough production elsewhere to make this competitive. Tax falls to 5-8 and the NFC North title is looking increasingly unlikely with Slim and Baumy ahead. The wild-card route is also getting very difficult. At this point, Tax needs to win out and hope for some help."
+    },
+    {
+      rank: 10,
+      previousRank: 11,
+      team: 'Curious George',
+      commentary: "CURIOUS GEORGE GETS A MUCH-NEEDED WIN OVER MAYE. Justin Jefferson exploded for 38.4, Aaron Jones added 17.8, and Austin Ekeler contributed 12.2 in the 113.06–72.94 victory. Curious is now 4-9, so the playoff path is still extremely unlikely, but this was a nice performance. At least there's some life left in the lineup. The goal now is to play spoiler and make the remaining contenders earn their wins."
+    },
+    {
+      rank: 11,
+      previousRank: 10,
+      team: '(Maye) B Win 3?',
+      commentary: "MAYE PUTS UP JUST 72.94 AND GETS BLOWN OUT BY CURIOUS GEORGE. Saquon Barkley was the lone bright spot with 25.3, but the rest of the lineup offered very little. At 2-11, the postseason is out of reach. This season has been a struggle from start to finish, and now the only real objective is to avoid finishing with another disappointing performance. Maybe start preparing for next year."
+    },
+    {
+      rank: 12,
+      previousRank: 12,
+      team: '#1 Woman Respector',
+      commentary: "ANOTHER LOSS FOR WOMAN RESPECTOR, THIS TIME TO DYKES. Josh Allen scored 25.18, Jakobi Meyers added 14.3, and Seattle's defense contributed 13, but the lineup couldn't get enough going. At 2-11, the playoff picture is officially out of reach. There isn't much left to play for besides pride, but finishing strong would at least give the team something to build on next season."
+    }
+  ]
+},
 };
